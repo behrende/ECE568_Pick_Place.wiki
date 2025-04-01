@@ -15,6 +15,8 @@ Uses CSI bus and `libcamera-still`:
 Without the `--immediate` flag, the command includes a preview that takes several seconds.
 With the flag, it takes about one second.
 
+RPi cameras supported by libcamera require [picacamera2](https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/PiCamera2-User-Guide/#raspberry-pi-compute-module-34) for Python control.
+
 ### USB cameras on RPi
 
 This guide describes using `fswebcam` and `ffmpeg` to take pictures.
